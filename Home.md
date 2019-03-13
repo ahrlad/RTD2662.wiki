@@ -1,0 +1,1 @@
+Documenting some of what I've found out digging into the RTD2660/2 IC and its cheap and easily available PCB designs.
