@@ -98,5 +98,6 @@ Most lvds panels don't come with an attached flat cable, but these panels do.
 
 Some displays come with a 60pin TTL connector. Most of the display size/resolution variants are easier available as 50pin screens, but afaik the 
 * HSD070ISN1-B01: 7.0", 800x600 panel (and compatibles) 
+
 Are only available with 60pin connectors. The additional pins are used for gamma correction stuff, and adapter boards are available that can make these screens work from a driver board with a 50pin connector. There are also a few boards that come with a 60pin connector on the board, or sometimes both a 50pin and a 60pin connector. 
 
