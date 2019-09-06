@@ -40,7 +40,7 @@ The *PCB800099*, aka the *VS-TY2662-v1*, is the most common board available, whi
 ### The '50 board
 ![](https://imgur.com/6Ukb3Fs.jpg)
 
-The *PCB800050* aka the *VS-TY040-V1* is notable mainly for its small size and cheapness. It's mainly used in car 
+The *PCB800050* aka the *VS-TY040-V1* is notable mainly for its small size and cheapness. 
 * Input: one analog/VGA pin header, two composite video (or one s-video), also on pin header. These boards usually come with pin header connectors to connect vga and power cables etc. 
 * Output: 40pin TTL panels (HSD050IDW1/compatibles) **only**. The driver circuitry needed to run the 50pin TTL panels isn't on this board, and afaik there aren't premade adapter boards available. 
 * Dimensions: a lean and mean 83mm x 58 mm, with no cumbersome connectors to worry about.
