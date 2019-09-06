@@ -50,8 +50,11 @@ The *PCB800050* aka the *VS-TY040-V1* is notable mainly for its small size and c
 
 The *PCB800066* aka the *VS-TY50-V1* has the same input pin headers as the '50 board, but comes with the full-featured 50pin connector, ready for your AT065TN14 or AT056TN52v.3 or any of the great many panels that come with compatible interfaces. The board is nowhere near as common as the '99 board, and will probably cost you somewhere between $15-$24, but the
 * Dimensions: a minuscule 77.2mm x 44.3mm 
+
 might be small enough to fit into your pocket xbox or whatever you're into.
 
-**To do: **
-Keypad/leds
-Different pins for backlight and panel enable
+**To do:**
+* Keypad/leds
+* Backlight/panel enable pins
+* Backlight driver schematics
+* ???
