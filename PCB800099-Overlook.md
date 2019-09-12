@@ -40,7 +40,7 @@ The most common RTD2660/2 implementation. Features include:
 
 (Also not separately checked or confirmed):
 
-![](https://imgur.com/CwZmjzk.png)
+![](https://imgur.com/XJQZxLU.png)
 
 ## Board pictures 
 
