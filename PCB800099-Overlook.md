@@ -1,4 +1,13 @@
-# '99 board 
+# PCB800099/VS-TY2662-v1 aka '99 Board
+
+The most common RTD2660/2 implementation. Features include: 
+## Hardware: 
+![](https://imgur.com/H6eYcc6.png)
+* Crimson: Switch-mode buck converter, adjustable, set to 3.3v. LM2576
+* Orange (under inductor) Switch-mode boost backlight driver PT4103
+* Light blue: AMS1117-1.8 Fixed voltage LDO voltage regulator
+* Purple: P-channel mosfet, 9435
+* Yellow: 8-pin SPI flash memory (different manufacturers)
 
 ## Input:
 
