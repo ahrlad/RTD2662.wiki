@@ -11,10 +11,9 @@
 * 50Pin TTL interface (24 bit) for AT070TN92-style displays
 
 ## Pin config 
-Seems to be identical to '99 board, subject to tests.
 
 (Not separately confirmed, double check yourself before trusting my numbers:
-* Backlight enable pin: **111**, P3D4
+* Backlight enable pin: **108**, P8D1
 * TTL Panel enable pin: **Pin110**, P3D3
 * TTL U/D scan direction sel: **Pin98**, P5D4
 * TTL L/R scan selection sel: **Pin99**, P5D5
@@ -28,9 +27,11 @@ Seems to be identical to '99 board, subject to tests.
 
 ## Simplified schematic 
 
-No schematic, since there don't seem to be any relevant changes vs the '99 board. The backlight current limiting resistor seems to be a 2R2 (limiting current to about 45 mA) rather than the '99's 1R0 (about 100 mA) though.
+![](https://imgur.com/yaThYBX.png)
 
-## Board pictures 
+Much like the PCB800099, differences being that backlight enable is pin 108 rather than 111, and the current limiting resistor is 2.2 ohms (1.0 ohms on the '99). This should mean backlight current is limited to about 40 mA.
+
+# Board pictures 
 
 (Resized and mirrored so they can be layered for pin tracing. The pics are from somewhat different board revisions but most traces make sense anyway):
 
