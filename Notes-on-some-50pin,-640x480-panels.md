@@ -65,7 +65,7 @@ Now, the attentive reader will object; "did you not specify *three* working 640x
 
 * **ZJ050NA-08C, 5.0", 640x480 panel with 24bit color depth**
 
-**Front:**![](https://imgur.com/cCMaiA0.png)
+**Front:**![](https://imgur.com/5UOa5Pr.png)
 **Back:**![](https://imgur.com/yFwykz4.png)
 
 
