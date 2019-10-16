@@ -68,10 +68,10 @@ Now, the attentive reader will object; "did you not specify *three* working 640x
 **Front:**![](https://imgur.com/cCMaiA0.png)
 **Back:** ![](https://imgur.com/BYX05b8.png)
 
-* **Cost:** Available from Aliexpress for about $18 and up
+**Cost:** Available from Aliexpress for about $18 and up
 
-* **Driver board:** No working firmware images, much like the above panels. Sometimes sold with custom MStar driver boards like the ones above.
+**Driver board:** No working firmware images, much like the above panels. Sometimes sold with custom MStar driver boards like the ones above.
 
-* **Notes:** Uses the exact same voltages as the AT070TN92, and should therefore work with the standard '99 board with only firmware editing. Why haven't I written about it instead, you ask? Well, it took me a while to figure out what was wrong with the AT056 and AT050 panels, and only after that did I recognize that the ZJ050 panel had a more sensible pinout. So, I've neither bought one yet or tried it with the above firmware timings, which would probably have saved me a lot of time honestly. I do plan on ordering a couple and making sure they work with the same timings.
+**Notes:** Uses the exact same voltages as the AT070TN92, and should therefore work with the standard '99 board with only firmware editing. Why haven't I written about it instead, you ask? Well, it took me a while to figure out what was wrong with the AT056 and AT050 panels, and only after that did I recognize that the ZJ050 panel had a more sensible pinout. So, I've neither bought one yet or tried it with the above firmware timings, which would probably have saved me a lot of time honestly. I do plan on ordering a couple and making sure they work with the same timings.
 
 Anyway this panel is sometimes sold as an "alternative to AT050TN22" and stuff like that, so you might search for one of these panels and find the other one. Easy distinction is that the AT050TN22 panel has its cable on the right side when viewed from the front, while the ZJ050NA-08C has its cable centered. 
