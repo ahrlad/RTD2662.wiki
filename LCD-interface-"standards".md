@@ -62,6 +62,11 @@ Which makes it seem like it'd be kind of a pain to find a driver chip for. On th
 * AT070TN90-94: 7.0", 800x480 (lots of compatibles exist)
 * AT080TN52: 8.0", 800x600 panel
 
+**EDIT: not all above panels work with the '99 board due to annoying hardware stuff and voltage requirements. Never trust my stuff without doing research by yourself**
+
+**I did a write-up on the 640x480 screens in this wiki which addresses some of this.**
+
+
 **40pin TTL displays**
 
 This semi-standard is very similar, but not identical to the one above. It puts a bit of driver circuitry onto the FFC cable, which means it can cut out a bunch of pins, like here with the HSD050IDW1 display:
